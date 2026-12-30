@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Outfit Match</title>
+<meta name="claude:search" content="Armario digital en español: una persona fotografía su ropa, la clasifica por categorías, colores y etiquetas, y crea outfits con sus propias prendas. Incluye generador de conjuntos por ocasión y estilo, calendario de outfits, favoritos y estadísticas. Diseño elegante en rosa palo, beige, blanco y dorado. También: virtual closet, wardrobe planner, outfit planner, organizador de ropa.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f3dcd7">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Outfit Match">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Italiana&family=Figtree:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#inicio" aria-label="Outfit Match, ir a inicio">Outfit Match</a>
+  <nav id="nav-top" aria-label="Secciones"></nav>
+  <div class="tools"><claude-share></claude-share><a id="link-fav" href="#favoritos" aria-label="Favoritos"></a><a id="link-stats" href="#estadisticas" aria-label="Estadísticas"></a></div>
+</header>
+<main id="view" tabindex="-1"><p class="loading">Abriendo tu armario…</p></main>
+<nav id="nav-bottom" aria-label="Secciones"></nav>
+
+<dialog id="editor" class="big" aria-label="Prenda"></dialog>
+<dialog id="composer" class="full" aria-label="Crear outfit"></dialog>
+<dialog id="sheet" aria-label="Opciones"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<input id="pick-gallery" type="file" accept="image/*" multiple hidden>
+<input id="pick-camera" type="file" accept="image/*" capture="environment" hidden>
+
+<script src="store.js"></script>
+<script src="stylist.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
